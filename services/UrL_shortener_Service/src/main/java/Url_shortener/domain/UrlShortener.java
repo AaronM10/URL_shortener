@@ -1,5 +1,8 @@
-package Url_shortener.Domain;
-import jakarta.persistence.*;
+package Url_shortener.domain;
+import jakarta.persistence.Column;
+import jakarta.persistence.Entity;
+import jakarta.persistence.Id;
+import jakarta.persistence.Table;
 
 @Entity
 @Table(name = "urls")

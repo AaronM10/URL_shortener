@@ -1,4 +1,4 @@
-package Url_shortener.Controllers;
+package Url_shortener.controllers;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;
@@ -8,8 +8,8 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
 import Url_shortener.DTO.UrlShortenerDTO;
-import Url_shortener.Domain.UrlShortener;
-import Url_shortener.Service.UrlShortenerService;
+import Url_shortener.domain.UrlShortener;
+import Url_shortener.service.UrlShortenerService;
 
 @RestController
 @RequestMapping("/shorten")

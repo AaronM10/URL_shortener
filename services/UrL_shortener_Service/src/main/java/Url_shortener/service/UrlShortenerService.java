@@ -1,13 +1,10 @@
-package Url_shortener.Service;
+package Url_shortener.service;
 
-import Url_shortener.Domain.UrlShortener;
-import Url_shortener.DTO.UrlShortenerDTO;
-import Url_shortener.Repository.UrlShortenerRepository;
-import jakarta.transaction.Transactional;
-import org.springframework.http.HttpStatus;
 import org.springframework.stereotype.Service;
-import org.springframework.web.server.ResponseStatusException;
-import java.util.List;
+
+import Url_shortener.domain.UrlShortener;
+import Url_shortener.repository.UrlShortenerRepository;
+import jakarta.transaction.Transactional;
 
 
 @Service

@@ -1,7 +1,7 @@
 package Url_shortener.DTO;
 
-import Url_shortener.Domain.UrlShortener;
-import Url_shortener.Repository.UrlShortenerRepository;
+import Url_shortener.domain.UrlShortener;
+import Url_shortener.repository.UrlShortenerRepository;
 import org.springframework.http.HttpStatus;
 import org.springframework.web.server.ResponseStatusException;
 

@@ -1,6 +1,6 @@
-package Url_shortener.Repository;
+package Url_shortener.repository;
 
-import Url_shortener.Domain.UrlShortener;
+import Url_shortener.domain.UrlShortener;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.data.jpa.repository.Query;
 
