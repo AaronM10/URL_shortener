@@ -8,26 +8,28 @@ pipeline {
             }
         stage('Build (for testing)') {
             steps {
-                dir('services/shortener-service') {
+                dir('services/UrL_shortener_Service') {
                     sh './gradlew build -x test'
                 }
             }
         }
         stage('Tests') {
             steps {
-                dir('services/shortener-service') {
+                dir('services/UrL_shortener_Service') {
                     sh './gradlew test'
                 }
             }
         }
         stage('Building Image After Testing (Containerising it)') {
             steps {
-                sh 'docker build -t aaronm10/shortener-service:v1 .'
+                dir('services/UrL_shortener_Service') {
+                    sh 'docker build -t aaronm10/shortener-service:v1 .'
+                }
             }
         }
         stage('Pushing Image to Docker') {
             steps {
-                sh 'docker push -t aaronm10/shortener-service:v1 .'
+                sh 'docker push aaronm10/shortener-service:v1'
             }
         }
         stage('Deploy To Kuberentes') {

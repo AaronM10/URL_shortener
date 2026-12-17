@@ -35,7 +35,7 @@ public class UrlShortenerService {
         String code = "";
         int i = 0;
         while (i < 6) {
-            int randomLetterNumber = (int)((Math.random() * 27) + 96); // 97 to 122 (ascii values of lower case letters)
+            int randomLetterNumber = (int)((Math.random() * 26) + 97); // 97 to 122 (ascii values of lower case letters)
             int lowerOrUpper = (int)(Math.random() * 2); // 0 to 1 (ascii values of lower case letters)
             if (lowerOrUpper == 0) {
                 char character = (char) randomLetterNumber;
